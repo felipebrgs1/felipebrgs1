@@ -36,9 +36,3 @@ Plataforma minimalista de monitoramento de erros que aceita **qualquer SDK ofici
 - Sempre estudando arquitetura de software e observabilidade
 
 ---
-
-![felipebrgs1's Stats](https://github-readme-stats.vercel.app/api?username=felipebrgs1&theme=darcula&show_icons=true&hide_border=false&count_private=true)
-
-![felipebrgs1's Streak](https://github-readme-streak-stats.herokuapp.com/?user=felipebrgs1&theme=darcula&hide_border=false)
-
-![felipebrgs1's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=felipebrgs1&theme=darcula&show_icons=true&hide_border=false&layout=compact)
