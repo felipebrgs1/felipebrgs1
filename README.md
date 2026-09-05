@@ -1,38 +1,28 @@
 # 👋 Olá! Eu sou o Felipe Borgaco
 
-**Desenvolvedor Full-Stack Pleno** · Imperatriz - MA 🇧🇷
+**Desenvolvedor Full-Stack Pleno | Node.js • React • Next.js • Vue.js • TypeScript** · Imperatriz - MA 🇧🇷
 
 🌐 [Portfólio](https://felipeborgaco.pages.dev/) · 💼 [LinkedIn](https://linkedin.com/in/felipeborgaco) · 📧 felipeborgaco@proton.me
 
 ## 🚀 Sobre mim
 
-Desenvolvedor full-stack com ~3 anos de experiência em aplicações críticas em produção — do código ao deploy. Curto construir soluções completas: APIs, front-ends modernos, infra auto-hospedada e ferramentas de desenvolvedor. Apaixonado por arquitetura de software, boas práticas e open-source. Atualmente estudando System Design.
+Full-stack com 2+ anos de aplicações em produção, de ponta a ponta: do esboço ao deploy. Hoje como Pleno na **VOZ EDUCA** (CRM Laravel + Vue, portal de cobrança **Next.js + Iugu**, fork do **Chatwoot** em produção) e Back-end na **SCS** (APIs **Node.js** + **RabbitMQ**). Especialidade: **Node no back, React/Next e Vue no front**, com IA aplicada (agente WhatsApp + RAG interno).
 
-## ⭐ Projeto em destaque
+## ⭐ Projetos em destaque
 
-### [sentry-like](https://github.com/felipebrgs1/sentry-like) — Error tracking compatível com Sentry
+### [sentry-like](https://github.com/felipebrgs1/sentry-like) — error tracking full-stack
+Aceita qualquer SDK do Sentry, só apontar o DSN. **API:** Bun + Elysia + SQLite (Drizzle), ingestão síncrona sem fila. **Web:** React 19 + TanStack + Tailwind v4. Fingerprinting de issues, regressão, rate limits. Roda numa VPS de 512MB.
 
-Plataforma minimalista de monitoramento de erros que aceita **qualquer SDK oficial do Sentry** — é só apontar o DSN. Sem Kafka, sem Java, sem 10 containers: roda em uma VPS com 512MB de RAM.
+### [meu-gpt](https://github.com/felipebrgs1/meu-gpt) — ChatGPT próprio com RAG, self-hosted
+**API:** Hono em Cloudflare Workers + D1/Vectorize/R2. **Web:** React 19 + TanStack. Embeddings/chat/rerank via OpenRouter, streaming SSE, auth single-user. Prova de RAG e arquitetura serverless.
 
-- **API**: Bun + Elysia + SQLite (Drizzle) — ingestão síncrona, sem filas
-- **Web**: React 19 + TanStack Router/Query + Tailwind v4
-- **Features**: fingerprinting de issues, detecção de regressão, rate limiting (`X-Sentry-Rate-Limits`), tunnel anti ad-blocker
-- **Deploy**: 1 Dockerfile ou serverless na Cloudflare (D1, R2, KV)
-- **Monorepo**: Turborepo
+### [angular](https://github.com/felipebrgs1/angular) — marketplace completo ([demo](https://ui.felipebrg.com.br/))
+Angular 21 zoneless + SSR: auth com guards, admin, dashboard seller, cart/checkout, mocks com json-server. Componentes próprios + Tailwind. Prova de front enterprise (rotas, estado, formulários, testes Vitest).
 
-## 🛠️ Tecnologias e Ferramentas
+## 🛠️ Stack
 
-- **🚩 Linguagens:** TypeScript, JavaScript, Go, Java, PHP, Ruby
-- **⚙️ Back-end:** Node.js, Bun, Elysia, Express, Fiber, Spring Boot, Laravel, Ruby on Rails
-- **🎨 Front-end:** React, Next.js, Vue.js, Nuxt, React Native, Tailwind CSS, TanStack, Pinia
-- **🗄️ Banco de dados & mensageria:** PostgreSQL, SQLite, Redis, Prisma, Drizzle, RabbitMQ, Kafka
-- **☁️ Cloud & DevOps:** AWS, Oracle Cloud (OCI), Cloudflare Workers, Docker, Kubernetes, CI/CD, GitHub Actions, Linux
-- **🤖 IA no fluxo de dev:** Claude Code, Codex, OpenCode
-
-## ⚡ Curiosidades
-
-- Mantenho um fork customizado do **Chatwoot** em produção
-- Gosto de infra auto-hospedada: minhas aplicações rodam em VPS própria com Docker
-- Sempre estudando arquitetura de software e observabilidade
-
----
+- **Front:** React · Next.js (App Router, SSR, Server Actions) · Vue.js / Nuxt · Angular · Tailwind · Zustand · Pinia · TanStack Query/Table · Hook Form + Zod
+- **Back:** Node.js · TypeScript · Laravel · APIs REST · RabbitMQ · Sidekiq · Redis
+- **Dados:** PostgreSQL (pgvector) · SQLite/D1 · Drizzle/Prisma
+- **Cloud/DevOps:** AWS (EC2, S3) · Cloudflare Workers · Docker · CI/CD GitHub Actions · Linux
+- **IA aplicada:** agentes LLM · RAG · embeddings · OpenRouter · WhatsApp/Chatwoot
