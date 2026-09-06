@@ -16,13 +16,13 @@ Aceita qualquer SDK do Sentry, só apontar o DSN. **API:** Bun + Elysia + SQLite
 ### [meu-gpt](https://github.com/felipebrgs1/meu-gpt) — ChatGPT próprio com RAG, self-hosted
 **API:** Hono em Cloudflare Workers + D1/Vectorize/R2. **Web:** React 19 + TanStack. Embeddings/chat/rerank via OpenRouter, streaming SSE, auth single-user. Prova de RAG e arquitetura serverless.
 
-### [angular](https://github.com/felipebrgs1/angular) — marketplace completo ([demo](https://ui.felipebrg.com.br/))
-Angular 21 zoneless + SSR: auth com guards, admin, dashboard seller, cart/checkout, mocks com json-server. Componentes próprios + Tailwind. Prova de front enterprise (rotas, estado, formulários, testes Vitest).
+### [mystack](https://github.com/felipebrgs1/mystack) — template fullstack opinativo
+Clone e use: Expo + React + Hono + Drizzle + Zod + oRPC + Tailwind. **API:** Hono + oRPC contract-first + Postgres (Drizzle). **Web:** Vite + React + TanStack Router/Query + Tailwind v4 + shadcn. **Mobile:** Expo SDK 57 com o mesmo client oRPC. **Desktop:** Tauri servindo o build web. Testes com PGlite, OpenAPI gerado.
 
 ## 🛠️ Stack
 
-- **Front:** React · Next.js (App Router, SSR, Server Actions) · Vue.js / Nuxt · Angular · Tailwind · Zustand · Pinia · TanStack Query/Table · Hook Form + Zod
-- **Back:** Node.js · TypeScript · Laravel · APIs REST · RabbitMQ · Sidekiq · Redis
+- **Front:** React · Next.js (App Router, SSR, Server Actions) · Vue.js / Nuxt · Expo / React Native · Tailwind · shadcn · Zustand · Pinia · TanStack Query/Router/Table · Hook Form + Zod
+- **Back:** Node.js · TypeScript · Hono · oRPC · Laravel · APIs REST · RabbitMQ · Sidekiq · Redis
 - **Dados:** PostgreSQL (pgvector) · SQLite/D1 · Drizzle/Prisma
 - **Cloud/DevOps:** AWS (EC2, S3) · Cloudflare Workers · Docker · CI/CD GitHub Actions · Linux
 - **IA aplicada:** agentes LLM · RAG · embeddings · OpenRouter · WhatsApp/Chatwoot
